@@ -1,35 +1,35 @@
-# WEALTHPATH 6.0
+# WEALTHPATH 26.0 — Financial Management, Profit Optimization & Capital Allocation
 
-A local-first personal wealth-building decision-support prototype.
+WEALTHPATH 26.0 builds on the supplied WEALTHPATH 26.0 application and adds a financial management workspace while retaining the prior wealth assessment, global opportunity research, enterprise operating system, business creation and sales-growth systems.
 
-## Run
-1. Extract the ZIP.
-2. Open `index.html` in a modern browser. If browser restrictions prevent local loading, serve the folder over HTTP (for example `python -m http.server 8000`) and open the displayed local address.
-3. On Android, host it over HTTPS and use Chrome's Add to Home screen.
+## Version 26.0 additions
 
-## Version 7.0 additions
-- Wealth Operating System with an execution board, due dates, priorities and completion evidence
-- Opportunity scorecard for comparing customer pain, willingness to pay, customer access, margin potential, capability fit, capital affordability and execution simplicity
-- Cash-flow transaction log with income, expenses and net recorded cash flow
-- Productive asset register
-- Dated reassessment snapshots to track changes over time
+- Income and expense transaction register with date, category, business and currency.
+- Monthly recorded cash-movement summary, explicitly distinguished from accrual-basis profit and loss.
+- Simple cash-flow scenario calculator with user-defined opening cash, monthly inflows/outflows and forecast horizon.
+- Accounts receivable and payable registers with due dates and paid/unpaid status.
+- Debt register with balance, stated annual rate, monthly payment and next due date.
+- Monthly expense budgets compared with entered expenses for matching category, month and currency.
+- Surplus allocation planner for cash reserves, debt principal reduction, business reinvestment and productive asset acquisition. It prevents planned allocations from exceeding the entered surplus.
+- Optional secure AI financial-management review at `/api/financial-management-review`.
+- Dedicated export and inclusion in the complete app backup/restore.
 
-## Included
-- Profile and personal constraints
-- 35 assessment dimensions and 525 reflective questions
-- 120 wealth-building pathways
-- Guided advisor conversation using transparent local rules
-- Preliminary pathway screening and explanation flags
-- Market research evidence log for local opportunities
-- Unit economics and break-even calculator
-- Strategy builder, journey log and monthly review prompts
-- JSON data export; data is stored in browser localStorage
+All amounts are manually entered. Totals are kept separate by currency; there is no automatic FX conversion, bank connection, payment initiation or background account monitoring. The cash-flow scenario is a simplified constant-run-rate illustration, not a prediction. The monthly summary is recorded cash movement, not audited accounts or a full accrual statement.
+
+## Build the Android APK
+
+1. Extract this ZIP.
+2. Upload all contents inside `WEALTHPATH_26.0` to the root of your existing `Wealthpath-Android-` GitHub repository, including `.github`.
+3. Commit the changes.
+4. Open GitHub Actions and run **Build WEALTHPATH 26.0 Android APK** (or let the push trigger run).
+5. Download **WEALTHPATH-26.0-debug-apk**, extract it and install `app-debug.apk`.
+
+The ZIP contains source and the Android build workflow, not a precompiled native APK. GitHub Actions compiles the APK.
+
+## Secure AI configuration
+
+For live AI reviews, deploy `server.js` behind HTTPS and set `OPENAI_API_KEY` in the server environment. Never put an API key in the Android app, source files or public GitHub repository. The financial tools work locally without AI.
 
 ## Important limitations
-This is not a connected generative AI service, live market research engine, financial product recommender, or validated suitability model. Advisor output and pathway screening are heuristic prompts, not predictions, guarantees or regulated financial advice. The app does not independently verify Tanzanian/local prices, demand, suppliers, licences, taxes, legal requirements or investment providers. Research must be gathered and checked by the user. The 525 questions are reflective prompts; free-text answers are not deeply semantically interpreted. There is no login, cloud sync, backend, encryption-at-rest guarantee, analytics or multi-device sync. Export backups and protect access to the device.
 
-Before public launch, obtain professional review of financial-promotion and consumer-protection compliance, privacy and security, accessibility, local tax/licensing requirements, question quality and scoring. For genuine AI, connect a secure backend to an approved model API; never place secret API keys in browser JavaScript. For live local research, add reliable source connectors and require citations, dates and user verification.
-
-
-## Version 7.0 limitations
-Opportunity scores are structured self-assessments, not statistically validated success probabilities. Cash-flow records are user-entered and are not a substitute for professional bookkeeping. This build remains local-first and has no live AI, live market data, cloud account, shared database or automatic source verification. It does not provide personalized regulated investment recommendations.
+WEALTHPATH is educational business decision support, not regulated financial, investment, tax, legal or accounting advice. Verify financial records, obligations, interest terms, applicable rules and assumptions with qualified professionals. Do not enter bank passwords, payment-card secrets or authentication credentials.
